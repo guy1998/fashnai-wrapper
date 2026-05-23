@@ -1,0 +1,49 @@
+{
+  "name": "fashnai-wrapper",
+  "version": "1.0.0",
+  "description": "React component wrapper for the Fashn.ai virtual try-on API",
+  "main": "dist/fashnai-wrapper.cjs.js",
+  "module": "dist/fashnai-wrapper.es.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/fashnai-wrapper.es.js",
+      "require": "./dist/fashnai-wrapper.cjs.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "vite build && tsc --emitDeclarationOnly --declaration --outDir dist",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "example": "cd example && npm run dev",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "fashn",
+    "fashnai",
+    "virtual-try-on",
+    "fashion",
+    "ai",
+    "clothing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0",
+    "vite-plugin-dts": "^4.3.0"
+  }
+}
